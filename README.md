@@ -70,4 +70,6 @@ Push to your branch and open a Pull Request.
 
 📜 License
 
+
 This project is licensed under the MIT License – feel free to use and improve it.
+<img width="1896" height="909" alt="image" src="https://github.com/user-attachments/assets/5974df9d-8af7-4b75-9467-7c37f8faa5b2" />
